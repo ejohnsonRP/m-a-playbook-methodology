@@ -78,12 +78,14 @@
     }
 
     .back{
-      position:absolute;
-      left:18px; top:70px;
-      font-size:18px;
-      color:#000;
-      text-decoration:none;
-      font-weight:600;
+        position:absolute;
+        left:18px; top:70px;
+        font-size:18px;
+        color:#000;
+        text-decoration:none;
+        font-weight:600;
+
+        z-index: 1001;   /* ADD THIS: higher than .overlay (999) */
     }
     .back:hover{ text-decoration:underline; }
 
@@ -435,7 +437,7 @@
   <div class="desktop">
     <div class="logo">The Point</div>
 
-    <a class="back" href="page1.html">← Back</a>
+    <a class="back" href="page2.html">← Back</a>
 
     <div class="title">Methodology By Phase &amp; Stage</div>
     <div class="highlight"></div>
